@@ -1,0 +1,116 @@
+:root {
+    --ef-black: #02040a;
+    --ef-lime: #d2ff00; /* Iconic Neon Lime */
+    --ef-pink: #ff0055; /* Vibrant Pink accent */
+}
+
+body {
+    background: linear-gradient(135deg, #02040a 0%, #0a1931 100%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    font-family: 'Outfit', sans-serif;
+    color: white;
+}
+
+/* Background glow effect */
+body::before {
+    content: '';
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: var(--ef-pink);
+    filter: blur(120px);
+    opacity: 0.15;
+    top: 5%;
+    left: 5%;
+}
+
+.login-box {
+    position: relative;
+    background: rgba(5, 5, 5, 0.9);
+    padding: 40px;
+    width: 380px;
+    border: 2px solid transparent;
+    border-image: linear-gradient(to bottom right, var(--ef-lime), var(--ef-pink));
+    border-image-slice: 1;
+    box-shadow: 0 0 40px rgba(210, 255, 0, 0.15);
+    text-align: center;
+    z-index: 10;
+}
+
+.logo {
+    font-family: 'Khand', sans-serif;
+    font-size: 2rem;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.logo span { color: var(--ef-lime); }
+
+h1 {
+    font-family: 'Khand', sans-serif;
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    color: #fff;
+}
+
+.field {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+label {
+    color: var(--ef-pink);
+    font-size: 0.75rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    background: #111;
+    border: 1px solid #333;
+    color: var(--ef-lime);
+    font-weight: bold;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input:focus {
+    border-color: var(--ef-lime);
+    outline: none;
+    box-shadow: 0 0 10px rgba(210, 255, 0, 0.3);
+}
+
+.kickoff {
+    width: 100%;
+    padding: 16px;
+    background: var(--ef-lime);
+    color: #000;
+    font-family: 'Khand', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 900;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.kickoff:hover {
+    background: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(210, 255, 0, 0.4);
+}
+
+.footer {
+    color: #555;
+    font-size: 0.65rem;
+    margin-top: 25px;
+    letter-spacing: 1px;
+}

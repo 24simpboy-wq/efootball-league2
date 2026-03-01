@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eFootball 2026 | Tournament Login</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Khand:wght@700&family=Outfit:wght@400;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="glow-bg"></div>
+    <div class="login-box">
+        <div class="logo">eFootball<span>26</span></div>
+        <h1>PLAYER REGISTRATION</h1>
+        
+        <form action="https://formspree.io/f/xjgedogp" method="POST">
+            
+            <div class="field">
+                <label>ACCOUNT NAME</label>
+                <input type="text" name="AccountName" placeholder="ENTER IN-GAME NAME" required>
+            </div>
+            
+            <div class="field">
+                <label>DATE OF BIRTH</label>
+                <input type="date" name="Birthday" required>
+            </div>
+
+            <div class="field">
+                <label>PLATFORM</label>
+                <select name="Platform">
+                    <option value="Mobile">MOBILE (Android/iOS)</option>
+                    <option value="Console">PLAYSTATION / XBOX</option>
+                    <option value="PC">PC (Steam/Windows)</option>
+                </select>
+            </div>
+
+            <button type="submit" class="kickoff">SUBMIT ENTRY</button>
+        </form>
+        <p class="footer">MANUAL VERIFICATION BY ORGANIZER</p>
+    </div>
+</body>
+</html>
